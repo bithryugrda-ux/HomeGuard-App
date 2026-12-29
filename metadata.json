@@ -1,0 +1,6 @@
+{
+  "name": "حارس المنزل",
+  "description": "تطبيق كاميرا مراقبة منزلية محلي بدون إنترنت مع خدمة في المقدمة، كاشف حركة ذكي، تسجيل حلقي تلقائي، ووضع الشاشة السوداء لتوفير البطارية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

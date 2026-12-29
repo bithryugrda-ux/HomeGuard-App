@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- اسم التطبيق والخدمة والإشعار -->
+    <string name="app_name">حارس المنزل</string>
+    <string name="notification_channel_name">المراقبة الأمنية</string>
+    <string name="notification_channel_description">إشعار دائم وواضح يظهر أثناء تشغيل الكاميرا للمراقبة.</string>
+    <string name="notification_monitoring_title">حارس المنزل</string>
+    <string name="notification_monitoring_active">مراقبة أمنية نشطة</string>
+    <string name="notification_monitoring_recording">مراقبة أمنية نشطة • جارٍ تسجيل مقطع %1$s</string>
+    <string name="notification_subtext_offline">تخزين محلي بدون إنترنت</string>
+    <string name="notification_action_stop">إيقاف</string>
+    <string name="privacy_policy_url">https://example.com/homeguard-cam/privacy-policy</string>
+
+    <!-- شاشة التنقل السفلية -->
+    <string name="nav_camera">المراقبة</string>
+    <string name="nav_gallery">المقاطع</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- شاشة الترحيب والأذونات -->
+    <string name="onboarding_badge_offline">تخزين محلي 100% بدون إنترنت</string>
+    <string name="onboarding_hero_desc">هاتف قديم يعمل ككاميرا مراقبة منزلية محلية</string>
+    <string name="onboarding_title">حوّل هاتفك القديم إلى كاميرا مراقبة</string>
+    <string name="onboarding_subtitle">استفد من أي هاتف أندرويد قديم ليكون كاميرا أمنية منزلية خاصة بدون إنترنت، بدون اشتراكات سحابية، وبدون تسجيل خفي.</string>
+    <string name="onboarding_cta_start">ابدأ الآن</string>
+    <string name="onboarding_cta_continue">المتابعة إلى الكاميرا</string>
+    <string name="onboarding_cta_continue_later">المتابعة (منح الأذونات لاحقًا)</string>
+    <string name="onboarding_cta_done">تم</string>
+    <string name="onboarding_legal_note">يرجى وضع تنبيه واضح عند التصوير في الأماكن المشتركة التزامًا بقوانين الخصوصية المحلية. لا يدعم التطبيق أي تسجيل خفي أو سري.</string>
+    <string name="onboarding_read_privacy">قراءة سياسة الخصوصية</string>
+
+    <string name="badge_required">مطلوب</string>
+    <string name="badge_optional">اختياري</string>
+    <string name="badge_recommended">موصى به</string>
+    <string name="badge_auto">تلقائي</string>
+    <string name="action_grant">منح</string>
+    <string name="action_granted">تم المنح</string>
+
+    <string name="perm_camera_title">الوصول إلى الكاميرا</string>
+    <string name="perm_camera_desc">لالتقاط مقاطع الفيديو بصيغة MP4 وتشغيل كشف الحركة محليًا على الجهاز.</string>
+    <string name="perm_mic_title">الميكروفون (الصوت)</string>
+    <string name="perm_mic_desc">لتسجيل الصوت مع الفيديو. يمكنك التخطي إذا كنت تفضّل التسجيل الصامت.</string>
+    <string name="perm_notif_title">إشعار الحالة الدائم</string>
+    <string name="perm_notif_desc">يشترط نظام أندرويد إظهار تنبيه واضح بعنوان «مراقبة أمنية نشطة» مع زر «إيقاف».</string>
+    <string name="perm_battery_title">الاستثناء من توفير البطارية</string>
+    <string name="perm_battery_desc">يسمح لنظام أندرويد بمواصلة التسجيل عند إطفاء الشاشة أو إغلاق التطبيق على الهواتف القديمة.</string>
+
+    <!-- حالات الخدمة والمراقبة -->
+    <string name="status_idle">جاهز</string>
+    <string name="status_armed">كشف الحركة مفعّل</string>
+    <string name="status_live">مراقبة مباشرة</string>
+    <string name="status_rec_motion">تسجيل • حركة</string>
+    <string name="status_rec_loop">تسجيل • حلقي</string>
+    <string name="status_rec_manual">تسجيل • يدوي</string>
+
+    <string name="service_status_ready">جاهز للمراقبة المحلية</string>
+    <string name="service_status_motion_armed">كشف الحركة جاهز • يتم تسجيل مقاطع 30 ثانية</string>
+    <string name="service_status_manual_ready">جاهز للتسجيل اليدوي أو الحلقي</string>
+    <string name="service_status_live_starting">الكاميرا تعمل • بدء التسجيل الحلقي</string>
+    <string name="service_status_recording_motion">تم اكتشاف حركة • جارٍ تسجيل مقطع 30 ثانية</string>
+    <string name="service_status_recording_loop">التسجيل الحلقي المستمر نشط</string>
+    <string name="service_status_recording_manual">التسجيل اليدوي نشط</string>
+    <string name="service_status_saved_armed">تم حفظ المقطع محليًا • كشف الحركة مفعّل</string>
+    <string name="service_status_saved">تم حفظ المقطع محليًا</string>
+    <string name="service_status_stopped">تم إيقاف المراقبة</string>
+
+    <!-- رسائل الأخطاء والتنبيهات -->
+    <string name="error_camera_permission_required">يجب منح إذن الكاميرا قبل بدء المراقبة.</string>
+    <string name="error_camera_service_start">تعذّر تشغيل خدمة الكاميرا في المقدمة: %1$s</string>
+    <string name="error_camera_unavailable">خطأ في الكاميرا: %1$s</string>
+    <string name="error_camera_generic">غير متاح</string>
+    <string name="error_recording_start">تعذّر بدء التسجيل: %1$s</string>
+    <string name="error_delete_clip">تعذّر حذف المقطع.</string>
+    <string name="toast_clip_deleted">تم حذف المقطع.</string>
+    <string name="toast_cleanup_freed">تم توفير مساحة بحذف %1$d من أقدم المقاطع.</string>
+    <string name="toast_storage_healthy">المساحة جيدة (أكثر من 500 م.ب متاحة).</string>
+
+    <!-- شاشة المراقبة الرئيسية -->
+    <string name="home_logo_desc">شعار حارس المنزل</string>
+    <string name="home_offline_desc">وضع عدم الاتصال بالإنترنت</string>
+    <string name="home_storage_online">تخزين محلي • %1$d م.ب متاحة</string>
+    <string name="home_storage_offline">بدون إنترنت • %1$d م.ب متاحة</string>
+    <string name="home_standby_title">الكاميرا جاهزة في وضع الانتظار</string>
+    <string name="home_standby_desc">اضغط على «بدء المراقبة» لتشغيل الخدمة في المقدمة وحفظ المقاطع محليًا.</string>
+    <string name="home_no_cam_title">إذن الكاميرا مطلوب</string>
+    <string name="home_no_cam_desc">امنح إذن الكاميرا لمعاينة المشهد وتسجيل مقاطع أمنية بدون إنترنت.</string>
+    <string name="home_review_permissions">مراجعة الأذونات</string>
+    <string name="home_lens_front">الكاميرا الأمامية</string>
+    <string name="home_lens_rear">الكاميرا الخلفية</string>
+    <string name="home_switch_to_rear">تبديل للخلفية</string>
+    <string name="home_switch_to_front">تبديل للأمامية</string>
+    <string name="home_flip_camera_desc">اختيار الكاميرا الأمامية أو الخلفية</string>
+    <string name="home_torch_desc">تشغيل أو إطفاء الفلاش</string>
+    <string name="home_events_count">%1$d حدث</string>
+    <string name="action_start_monitoring">بدء المراقبة</string>
+    <string name="action_stop_monitoring">إيقاف المراقبة</string>
+    <string name="action_black_screen">الشاشة السوداء</string>
+    <string name="action_record_now">تسجيل مقطع يدوي الآن</string>
+    <string name="action_stop_clip">إيقاف التسجيل الحالي</string>
+    <string name="home_motion_title">كاشف الحركة الذكي</string>
+    <string name="home_motion_subtitle">يسجّل مقاطع 30 ثانية عند الحركة (%1$s)</string>
+    <string name="home_motion_activity">مستوى الحركة</string>
+    <string name="home_motion_paused">كشف الحركة متوقف</string>
+    <string name="home_motion_off">إيقاف</string>
+    <string name="home_auto_deleted_notice">قام التسجيل الحلقي بتفريغ مساحة وحذف %1$d من أقدم المقاطع عند انخفاض المساحة عن 500 م.ب.</string>
+
+    <!-- أنواع التسجيل وحساسية الحركة -->
+    <string name="trigger_motion">حركة</string>
+    <string name="trigger_manual">يدوي</string>
+    <string name="trigger_continuous">حلقي</string>
+
+    <string name="sensitivity_low">منخفضة</string>
+    <string name="sensitivity_low_desc">حركة كبيرة فقط (أشخاص أو أبواب)</string>
+    <string name="sensitivity_medium">متوازنة</string>
+    <string name="sensitivity_medium_desc">موصى بها للغرف الداخلية</string>
+    <string name="sensitivity_high">عالية</string>
+    <string name="sensitivity_high_desc">حركة خفيفة وظلال</string>
+
+    <!-- وحدات التخزين -->
+    <string name="storage_title">التخزين المحلي</string>
+    <string name="storage_icon_desc">حالة التخزين المحلي</string>
+    <string name="storage_used_summary">%1$d مقطع • %2$s مستخدم</string>
+    <string name="storage_free_value">%1$s متاحة</string>
+    <string name="storage_floor_label">حد التنظيف التلقائي: 500 م.ب</string>
+    <string name="storage_unit_bytes">%1$d ب</string>
+    <string name="storage_unit_kb">%1$.0f ك.ب</string>
+    <string name="storage_unit_mb">%1$.1f م.ب</string>
+    <string name="storage_unit_gb">%1$.2f ج.ب</string>
+
+    <!-- معرض المقاطع -->
+    <string name="gallery_title">المقاطع المسجّلة</string>
+    <string name="gallery_subtitle">محفوظة بخصوصية تامة على هذا الجهاز</string>
+    <string name="gallery_refresh_desc">تحديث قائمة المقاطع</string>
+    <string name="gallery_cleanup_action">فحص</string>
+    <string name="gallery_filter_all">الكل (%1$d)</string>
+    <string name="gallery_filter_count">%1$s (%2$d)</string>
+    <string name="gallery_thumb_desc">صورة مصغّرة لمقطع %1$s</string>
+    <string name="gallery_play_desc">تشغيل المقطع</string>
+    <string name="gallery_share_desc">مشاركة المقطع</string>
+    <string name="gallery_delete_desc">حذف المقطع</string>
+    <string name="gallery_share_chooser">مشاركة مقطع المراقبة</string>
+    <string name="gallery_empty_image_desc">لا توجد مقاطع محفوظة بعد</string>
+    <string name="gallery_empty_title">لا توجد تسجيلات حتى الآن</string>
+    <string name="gallery_empty_filtered_title">لا توجد مقاطع تطابق هذا الفلتر</string>
+    <string name="gallery_empty_desc">ابدأ المراقبة من تبويب «المراقبة». ستظهر مقاطع الحركة والتسجيل اليدوي هنا بدون إنترنت.</string>
+    <string name="gallery_empty_filtered_desc">اختر «الكل» لعرض جميع المقاطع المحفوظة على الهاتف.</string>
+    <string name="dialog_delete_title">حذف المقطع؟</string>
+    <string name="dialog_delete_message">هل تريد حذف %1$s (%2$s) نهائيًا من ذاكرة الهاتف؟</string>
+    <string name="dialog_delete_simple">هل تريد حذف هذا المقطع نهائيًا من ذاكرة الهاتف؟</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_cancel">إلغاء</string>
+
+    <!-- مشغل الفيديو -->
+    <string name="player_back_desc">العودة إلى المعرض</string>
+    <string name="player_play_desc">تشغيل</string>
+    <string name="player_pause_desc">إيقاف مؤقت</string>
+    <string name="player_share_desc">مشاركة الفيديو</string>
+    <string name="player_delete_desc">حذف الفيديو</string>
+
+    <!-- شاشة الإعدادات -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_subtitle">اضبط توفير البطارية وكشف الحركة والتخزين المحلي</string>
+    <string name="settings_check_storage">فحص</string>
+    <string name="settings_motion_title">كاشف الحركة الذكي</string>
+    <string name="settings_motion_desc">يسجّل مقاطع 30 ثانية فقط عند وجود حركة</string>
+    <string name="settings_sensitivity_header">حساسية كشف الحركة</string>
+    <string name="settings_audio_title">تسجيل الصوت (اختياري)</string>
+    <string name="settings_audio_desc_ready">يُطبَّق عند بدء جلسة المراقبة القادمة</string>
+    <string name="settings_audio_desc_needed">امنح إذن الميكروفون من قسم الأذونات بالأسفل</string>
+    <string name="settings_segment_header">مدة المقطع في التسجيل الحلقي</string>
+    <string name="settings_segment_minutes">%1$d د</string>
+    <string name="settings_battery_section_title">استثناء من توفير البطارية</string>
+    <string name="settings_battery_section_desc">يمنع نظام أندرويد من إيقاف خدمة المراقبة أو قطع التسجيل عند إطفاء الشاشة أو ترك التطبيق في الخلفية لفترات طويلة.</string>
+    <string name="settings_battery_status_on">مفعّل: التطبيق مستثنى من قيود البطارية</string>
+    <string name="settings_battery_status_off">موصى به: التطبيق يخضع حاليًا لتحسين البطارية</string>
+    <string name="settings_battery_button_request">طلب استثناء من توفير البطارية</string>
+    <string name="settings_battery_button_done">تم الاستثناء من توفير البطارية</string>
+    <string name="settings_permissions_title">الأذونات وشاشة البدء</string>
+    <string name="settings_permissions_summary">الكاميرا: %1$s • الصوت: %2$s • البطارية: %3$s</string>
+    <string name="settings_state_ok">مفعّل</string>
+    <string name="settings_state_missing">ناقص</string>
+    <string name="settings_state_off">متوقف</string>
+    <string name="settings_state_unrestricted">مستثنى</string>
+    <string name="settings_state_standard">عادي</string>
+    <string name="settings_privacy_button">سياسة الخصوصية والتنبيه القانوني</string>
+    <string name="settings_ad_policy_note">سياسة الإعلانات: تظهر إعلانات تجريبية صغيرة فقط في صفحتي المراقبة (أثناء الانتظار) والمقاطع عند توفر الإنترنت، ولا تظهر أبدًا أثناء التسجيل أو بدون إنترنت.</string>
+
+    <!-- وضع الشاشة السوداء -->
+    <string name="black_screen_recording">جارٍ التسجيل محليًا</string>
+    <string name="black_screen_monitoring">مراقبة أمنية نشطة</string>
+    <string name="black_screen_saver">وضع توفير البطارية نشط</string>
+    <string name="black_screen_hint">اسحب لفتح الشاشة</string>
+    <string name="black_screen_unlock_desc">اسحب لفتح القفل والعودة إلى الشاشة</string>
+
+    <!-- الإعلان -->
+    <string name="ad_test_placeholder">إعلان تجريبي • يظهر فقط أثناء الانتظار</string>
+
+    <!-- نافذة سياسة الخصوصية -->
+    <string name="privacy_dialog_title">سياسة الخصوصية والتنبيه القانوني</string>
+    <string name="privacy_dialog_body">• فيديو محلي فقط: تبقى جميع مقاطع MP4 داخل مساحة التطبيق الخاصة على هذا الهاتف، ولا يتم رفع أي مقطع إلى الإنترنت.\n\n• مراقبة شفافة وقانونية: يعرض التطبيق دائمًا إشعارًا ظاهرًا بعنوان «مراقبة أمنية نشطة» مع زر «إيقاف». لا يدعم التطبيق أي تسجيل خفي.\n\n• إعلانات اختيارية: يتم تحميل إعلانات Google Mobile Ads (بمعرّفات اختبار في هذه النسخة) فقط عند توفر الإنترنت وعدم وجود تسجيل نشط.\n\n• الاستخدام القانوني: يرجى إعلام أفراد الأسرة أو الزوار بالتصوير حيثما يشترط القانون المحلي.</string>
+    <string name="privacy_dialog_open_web">فتح السياسة عبر الويب</string>
+    <string name="privacy_dialog_close">إغلاق</string>
+</resources>
